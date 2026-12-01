@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cream">#FFF7F4EE</color>
+    <color name="ic_launcher_background">#FF2F5D50</color>
+
+    <style name="Theme.PicSift" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/cream</item>
+    </style>
+</resources>

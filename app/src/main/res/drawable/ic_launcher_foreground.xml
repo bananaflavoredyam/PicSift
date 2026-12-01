@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 사진 두 장이 겹쳐 있는 모양: 뒤 카드는 위로 날아가는 중 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 뒤 카드 -->
+    <path
+        android:fillAlpha="0.45"
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M46,28 H72 A5,5 0 0 1 77,33 V62 A5,5 0 0 1 72,67 H46 A5,5 0 0 1 41,62 V33 A5,5 0 0 1 46,28 Z" />
+    <!-- 앞 카드 -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M36,40 H64 A5,5 0 0 1 69,45 V75 A5,5 0 0 1 64,80 H36 A5,5 0 0 1 31,75 V45 A5,5 0 0 1 36,40 Z" />
+    <!-- 산 -->
+    <path
+        android:fillColor="#FF2F5D50"
+        android:pathData="M35,75 L46,59 L53,68 L58,62 L65,75 Z" />
+    <!-- 해 -->
+    <path
+        android:fillColor="#FFE8836B"
+        android:pathData="M54,51 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+</vector>

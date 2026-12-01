@@ -25,5 +25,9 @@
 `main` 브랜치에 코드가 올라오면 GitHub Actions(`.github/workflows/build.yml`)가 APK를 빌드해서 Releases에 올려요.
 `ci-log` 브랜치에는 마지막 빌드 결과와 오류 요약이 남아요.
 
-`app/signing/`의 서명 키는 개인용이에요. 같은 키로 서명해야 업데이트를 덮어서 설치할 수 있어서 저장소에 넣어 두었어요.
-이 저장소의 Releases가 아닌 다른 곳에서 받은 PicSift APK는 설치하지 마세요.
+앱 서명 키는 저장소에 넣지 않고 GitHub Secrets에 보관해요.
+- `PICSIFT_KEYSTORE`: 서명 키 파일(base64)
+- `PICSIFT_KEY_PASSWORD`: 서명 키 비밀번호
+
+같은 키로 서명해야 업데이트를 덮어서 설치할 수 있으니, 처음 받은 키 파일은 따로 잘 보관해 두세요.
+Secrets가 없으면 코드 확인용 빌드만 하고 설치 파일은 올리지 않아요.
