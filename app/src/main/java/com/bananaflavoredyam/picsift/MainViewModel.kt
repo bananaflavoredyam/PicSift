@@ -241,7 +241,7 @@ class MainViewModel(app: Application) : AndroidViewModel(app) {
         message = "${count}개를 살렸어요"
     }
 
-    fun setGoal(value: Int) {
+    fun changeGoal(value: Int) {
         store.goal = value
         goal = value
         streak = store.streak(value)

@@ -182,7 +182,7 @@ fun HomeScreen(vm: MainViewModel) {
             current = goal,
             onDismiss = { showGoalDialog = false },
             onSave = {
-                vm.setGoal(it)
+                vm.changeGoal(it)
                 showGoalDialog = false
             },
         )
